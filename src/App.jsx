@@ -1,5 +1,16 @@
 import s from './App.module.css'
 
+import card01 from '/01.png'
+import card02 from '/02.png'
+import card03 from '/03.png'
+import card04 from '/04.png'
+import rede01 from '/instagram.png'
+import rede02 from '/github.png'
+import rede03 from '/linkedin.png'
+
+
+import banner from '/01.png'
+
 function App() {
 
   return (
@@ -11,13 +22,13 @@ function App() {
       </nav>
 
       <main>
-          <section id='s1'>
+          <section id='s1' className={s.s1}>
             <h1>Empresa Legal</h1>
           </section>
 
           <section id='s2'>
             <div className={s.left}>
-              <img src='' alt=''></img>
+              <img width={400} src={banner} alt=''></img>
             </div>
             <div className={s.right}>
               <h2>subtitle</h2>
@@ -27,7 +38,7 @@ function App() {
             
           <section id='s3'>
             <div className={s.card}>
-              <img src='' alt=''></img>
+              <img width={400} src={card02} alt=''></img>
               <div className={s.cardTexts}>
                 <h3>Card</h3>
                 <p>LOrem Ipsum</p>
@@ -35,7 +46,7 @@ function App() {
             </div>
 
             <div className={s.card}>
-              <img src='' alt=''></img>
+              <img width={400}  src={card04} alt=''></img>
               <div className={s.cardTexts}>
                 <h3>Card</h3>
                 <p>LOrem Ipsum</p>
@@ -43,7 +54,7 @@ function App() {
             </div>
 
             <div className={s.card}>
-              <img src='' alt=''></img>
+              <img width={400}  src={card03} alt=''></img>
               <div className={s.cardTexts}>
                 <h3>Card</h3>
                 <p>LOrem Ipsum</p>
@@ -53,9 +64,9 @@ function App() {
       </main>
 
       <footer>
-        <a href=''></a>
-        <a href=''></a>
-        <a href=''></a>
+        <a href='www.instagram.com'><img width={40} src={rede01}></img></a>
+        <a href='www.github.com'><img width={40} src={rede02}></img></a>
+        <a href='www.linkedin.com'><img width={40} src={rede03}></img></a>
       </footer>
     </>
   )
