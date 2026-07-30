@@ -9,7 +9,7 @@ import rede02 from '/github.png'
 import rede03 from '/linkedin.png'
 
 
-import banner from '/01.png'
+import banner from '/05.png'
 
 function App() {
 
@@ -26,7 +26,7 @@ function App() {
             <h1>Empresa Legal</h1>
           </section>
 
-          <section id='s2'>
+          <section id='s2' className={s.s2}>
             <div className={s.left}>
               <img width={400} src={banner} alt=''></img>
             </div>
@@ -36,9 +36,17 @@ function App() {
             </div>
           </section>
             
-          <section id='s3'>
+          <section id='s3' className={s.s3}>
             <div className={s.card}>
-              <img width={400} src={card02} alt=''></img>
+              <img width={400} src={card01} alt=''></img>
+              <div className={s.cardTexts}>
+                <h3>Card</h3>
+                <p>LOrem Ipsum</p>
+              </div>
+            </div>
+
+            <div className={s.card}>
+              <img width={400}  src={card02} alt=''></img>
               <div className={s.cardTexts}>
                 <h3>Card</h3>
                 <p>LOrem Ipsum</p>
